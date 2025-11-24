@@ -1,0 +1,80 @@
+.momotrustdisplay {
+  font-family: "Momo Trust Display", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.outfit {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.pacifico-regular {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.whitebgmomo {
+  background-color: #fff;
+  font-size: 17pt;
+  text-align: center;
+  font-family: "Momo Trust Display", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.whitebgoutfit {
+  background-color: #fff;
+  text-align: center;
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.celljhtml1 {
+  background-color: #091626;
+  color: #fff;
+  text-shadow: 2px 2px 4px #000;
+}
+
+.cellkhtml1 {
+  background-color: #0bc2cf;
+  background-image: url(bar.png);
+  font-family: "Momo Trust Display", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20pt;
+  text-align: center;
+  text-shadow: 2px 2px 4px #000;
+}
+
+table {
+  margin-left: auto;
+  margin-right: auto;
+  border-style: hidden;
+}
+
+td {
+  border-radius: 10px;
+  border-style: solid;
+  border-width: 2px;
+}
+
+.bluebg {
+  background-image: url(bluebg.png);
+  background-repeat: no-repeat;
+  background-size: 150%;
+}
+
+.gridbg {
+  background-image: url(grid.png);
+  border-color: #000;
+}
+
+.cellbhtml2 {
+  background-color: #eaeaea;
+}
